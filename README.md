@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img width="100%" alt="SAM" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:101114,50:1A1018,100:101114&text=SARMAD&fontColor=D90429&fontSize=68&fontAlignY=42&desc=ENGINEERING%20%2F%20CREATIVITY%20%2F%20SYSTEMS&descColor=40E0D0&descSize=13&descAlignY=68&animation=fadeIn" />
+<img width="100%" alt="SAM" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:101114,50:1A1018,100:101114&text=SAM&fontColor=D90429&fontSize=68&fontAlignY=42&desc=ENGINEERING%20%2F%20CREATIVITY%20%2F%20SYSTEMS&descColor=40E0D0&descSize=13&descAlignY=68&animation=fadeIn" />
 
 <br/>
 
